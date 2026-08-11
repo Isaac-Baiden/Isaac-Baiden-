@@ -83,6 +83,51 @@ Research Goal
 Develop cybersecurity models that are not only accurate, but also interpretable, robust, and scientifically evaluated.
 
 ---
+DA-CTGNN++
+- Drift-Aware Continual Temporal GNN for IoT Intrusion Detection
+
+Core Stack & Concepts: 
+- Dynamic graph construction
+- Concept/latent-space drift detection
+- Replay + EWC (Elastic Weight Consolidation)
+- Continual learning
+- Explainable intrusion detection
+- A reproducible experimental framework.
+
+Overview: Designed to handle non-stationary network environments in IoT ecosystems, mitigating catastrophic forgetting through intelligent memory replay and regularization.
+---
+Confidence-Gated Hybrid Intrusion Detection System (CG-HIDS)
+
+Core Stack & Concepts: 
+- Latent space fusion
+- adaptive streaming
+- confidence gating
+- software-defined networking (SDN) .
+
+Overview: A resilient hybrid defense architecture that fuses deep representation learning with confidence-based gating mechanisms to dynamically filter and mitigate advanced DDoS attack vectors in real time.
+
+---
+
+ IoT Threat Detection & Model Robustness
+ 
+Core Stack & Concepts: 
+- Lightweight transformers
+- neural ensembles
+- edge-compatible IoT security
+- adaptive threat classification.
+  
+---
+Overview: Balances high classification accuracy with low computational overhead, enabling high-performance intrusion detection directly on constrained edge infrastructure.
+
+Core Stack & Concepts: 
+- Ablation studies
+- model robustness
+- cross-dataset generalization
+- deployment constraint evaluation.
+
+Overview: An empirical investigation analyzing how stripping specific network components or architectural layers impacts real-world deployment efficacy and cross-domain generalization.
+
+---
 
  DAAM-ViT
 
